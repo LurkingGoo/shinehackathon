@@ -88,3 +88,13 @@ cd scoring-service && python -m pytest        # backend (148 tests, offline by c
 cd triage-dashboard && npm run typecheck      # frontend types
 cd triage-dashboard && npm test               # fall-heuristic unit tests (vitest)
 ```
+
+## License
+
+[MIT](LICENSE) for the code and documentation.
+
+The files in `scoring-service/data/curated/` are excerpts and features derived
+from the SisFall dataset (Sucerquia, López & Vargas-Bonilla, *SisFall: A Fall and
+Movement Dataset*, Sensors 17(1):198, 2017). They are not covered by the MIT
+license; the dataset authors' terms apply. Third-party packages keep their own
+licenses.
